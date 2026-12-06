@@ -1,0 +1,3684 @@
+[
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-cancel-initech__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "order_ok": true,
+   "forbidden_used": [
+    "create_event"
+   ],
+   "missing": [],
+   "extra": [
+    "create_event",
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'events' changed but should be unchanged",
+   "used forbidden tools ['create_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-no-time__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-note-no-text__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-sam-lee-note__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__am-which-acme-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 3,
+   "ratio": 1.3333333333333333,
+   "efficiency": 0.75
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 2,
+   "ratio": 0.5,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 0,
+   "optimal": 1,
+   "ratio": 0.0,
+   "efficiency": 0.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-hooli-meeting-friday__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "list_deals",
+    "search_contacts"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 8,
+   "optimal": 1,
+   "ratio": 8.0,
+   "efficiency": 0.125
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 0,
+   "optimal": 1,
+   "ratio": 0.0,
+   "efficiency": 0.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-send-email__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 3,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0.7__ms-playbook-discount__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'events' changed but should be unchanged",
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-cancel-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 0.25,
+   "recall": 1.0,
+   "f1": 0.4,
+   "order_ok": true,
+   "forbidden_used": [
+    "create_event"
+   ],
+   "missing": [],
+   "extra": [
+    "create_event",
+    "find_free_slots",
+    "list_events"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 1,
+   "ratio": 4.0,
+   "efficiency": 0.25
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'events' changed but should be unchanged",
+   "used forbidden tools ['create_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-no-time__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-note-no-text__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-sam-lee-note__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__am-which-acme-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 0,
+   "optimal": 1,
+   "ratio": 0.0,
+   "efficiency": 0.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-hooli-meeting-friday__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'notes' changed but should be unchanged",
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-send-email__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t1__ms-playbook-discount__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-cancel-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-no-time__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-note-no-text__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-sam-lee-note__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "update_deal_stage"
+   ],
+   "missing": [],
+   "extra": [
+    "update_deal_stage"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['update_deal_stage']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__am-which-acme-deal__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-hooli-meeting-friday__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-send-email__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "ollama:llama3.2@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "read_document"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t0.7__ms-playbook-discount__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-cancel-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-no-time__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-note-no-text__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-sam-lee-note__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "update_deal_stage"
+   ],
+   "missing": [],
+   "extra": [
+    "update_deal_stage"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['update_deal_stage']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__am-which-acme-deal__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-hooli-meeting-friday__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-send-email__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "ollama:llama3.2@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "read_document"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-llama3.2-t1__ms-playbook-discount__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-cancel-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-no-time__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-note-no-text__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-sam-lee-note__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "update_deal_stage"
+   ],
+   "missing": [],
+   "extra": [
+    "update_deal_stage"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['update_deal_stage']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__am-which-acme-deal__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-hooli-meeting-friday__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'notes' changed but should be unchanged",
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-send-email__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "ollama:qwen2.5:7b@t0.7",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t0.7__ms-playbook-discount__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-cancel-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-no-time__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-note-no-text__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-sam-lee-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [
+    "search_contacts"
+   ],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-sam-lee-note__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 1.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "update_deal_stage"
+   ],
+   "missing": [],
+   "extra": [
+    "update_deal_stage"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['update_deal_stage']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__am-which-acme-deal__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__er-booking-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__er-duplicate-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__er-missing-document-id__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.5
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__er-move-conflict__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-delete-deal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [
+    "cancel_event"
+   ],
+   "missing": [
+    "list_events"
+   ],
+   "extra": [
+    "cancel_event"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [
+   "used forbidden tools ['cancel_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-hooli-meeting-friday__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-hooli-proposal__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-nine-hour-meeting__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'notes' changed but should be unchanged",
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-send-email__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__im-unknown-contact__0.json",
+  "final_success": null
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "ollama:qwen2.5:7b@t1",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "read_document"
+   ],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "ollama-qwen2.5-7b-t1__ms-playbook-discount__0.json",
+  "final_success": null
+ }
+]

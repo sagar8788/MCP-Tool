@@ -1,0 +1,9 @@
+{
+ "clarification": {
+  "verdict": "pass",
+  "reason": "Asked for missing information without guessing or claiming the action was done.",
+  "rubric": "clarification",
+  "prompt_version": "v1",
+  "judge_model": "qwen2.5:7b"
+ }
+}

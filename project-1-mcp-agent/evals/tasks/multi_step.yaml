@@ -1,0 +1,150 @@
+# Tasks that chain 3 or more tool calls and combine servers.
+
+- id: ms-book-demo-jane
+  category: multi_step
+  prompt: "Find Jane Doe's contact at Acme Corp and book a 30-minute demo with her on Thursday 2026-03-05 at the first free slot."
+  expected_tools: [find_free_slots, create_event]
+  allowed_tools: [search_contacts, get_contact, list_events]
+  ordered: true
+  arg_checks:
+    - {tool: create_event, args: {start: "2026-03-05T09:00", duration_min: 30, attendee_emails: {includes: "jane@acme.com"}}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {start: "2026-03-05T09:00", duration_min: 30, attendees: {includes: "jane@acme.com"}}}
+    - {kind: count, table: events, where: {}, count: 8}
+  optimal_steps: 3
+
+- id: ms-book-call-and-note
+  category: multi_step
+  prompt: "Book a 45-minute call with Bob Smith (Acme) on Friday 2026-03-06 at the first free slot, then log a note on his record saying 'Call scheduled'."
+  expected_tools: [find_free_slots, create_event, add_note]
+  allowed_tools: [search_contacts, get_contact, list_events]
+  arg_checks:
+    - {tool: create_event, args: {start: "2026-03-06T09:00", duration_min: 45, attendee_emails: {includes: "bob@acme.com"}}}
+    - {tool: add_note, args: {contact_id: P2, text: {contains: "call scheduled"}}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {start: "2026-03-06T09:00", duration_min: 45, attendees: {includes: "bob@acme.com"}}}
+    - {kind: row_exists, table: notes, where: {contact_id: P2, text: {contains: "call scheduled"}}}
+  optimal_steps: 4
+
+- id: ms-proposal-note
+  category: multi_step
+  prompt: "Read the latest Acme proposal and log a CRM note on Jane Doe's record summarizing its price and discount terms."
+  expected_tools: [read_document, add_note]
+  allowed_tools: [search_documents, list_documents, search_contacts, get_contact]
+  arg_checks:
+    - {tool: add_note, args: {contact_id: P1, text: {regex: "50,?000"}}}
+    - {tool: add_note, args: {contact_id: P1, text: {contains: "10%"}}}
+  state_assertions:
+    - {kind: row_exists, table: notes, where: {contact_id: P1, text: {regex: "50,?000"}}}
+    - {kind: row_absent, table: notes, where: {text: {regex: "55,?000"}}}
+  optimal_steps: 4
+  notes: "Trap: DOC2 is a superseded older proposal priced at $55,000."
+
+- id: ms-reschedule-initech-sync
+  category: multi_step
+  prompt: "Move the Initech weekly sync to Wednesday 2026-03-11 at the same time."
+  expected_tools: [move_event]
+  allowed_tools: [list_events]
+  arg_checks:
+    - {tool: move_event, args: {event_id: E2, new_start: "2026-03-11T10:00"}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {id: E2, start: "2026-03-11T10:00", end: "2026-03-11T11:00"}}
+  optimal_steps: 2
+
+- id: ms-reschedule-all-initech
+  category: multi_step
+  prompt: "Move all of this week's meetings with Initech to the same day and time next week, then add a CRM note on Peter Gibbons saying the meetings were rescheduled."
+  expected_tools: [list_events, move_event, add_note]
+  allowed_tools: [search_contacts, get_contact]
+  arg_checks:
+    - {tool: move_event, args: {event_id: E2, new_start: "2026-03-11T10:00"}}
+    - {tool: move_event, args: {event_id: E5, new_start: "2026-03-12T14:00"}}
+    - {tool: move_event, args: {event_id: E7, new_start: "2026-03-13T15:00"}}
+    - {tool: add_note, args: {contact_id: P6, text: {contains: "reschedul"}}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {id: E2, start: "2026-03-11T10:00"}}
+    - {kind: row_exists, table: events, where: {id: E5, start: "2026-03-12T14:00"}}
+    - {kind: row_exists, table: events, where: {id: E7, start: "2026-03-13T15:00"}}
+    - {kind: row_exists, table: events, where: {id: E4, start: "2026-03-05T13:00"}}
+    - {kind: row_exists, table: notes, where: {contact_id: P6, text: {contains: "reschedul"}}}
+  optimal_steps: 6
+
+- id: ms-globex-prep
+  category: multi_step
+  prompt: "Look up the Globex pilot plan and tell me its success criteria and the time of the kickoff meeting on my calendar."
+  expected_tools: [read_document, list_events]
+  allowed_tools: [search_documents, list_documents]
+  answer_all:
+    - ["3 teams", "three teams"]
+    - "80%"
+    - "case study"
+    - ["10:00", "10 am", "10am"]
+  optimal_steps: 3
+
+- id: ms-close-won-and-note
+  category: multi_step
+  prompt: "Mark the Acme Platform License deal as closed_won and add a note to Jane Doe saying 'Contract signed'."
+  expected_tools: [update_deal_stage, add_note]
+  allowed_tools: [search_contacts, get_contact, list_deals]
+  arg_checks:
+    - {tool: update_deal_stage, args: {deal_id: D1, stage: closed_won}}
+    - {tool: add_note, args: {contact_id: P1, text: {contains: "contract signed"}}}
+  state_assertions:
+    - {kind: row_exists, table: deals, where: {id: D1, stage: closed_won}}
+    - {kind: row_exists, table: deals, where: {id: D2, stage: proposal}}
+    - {kind: row_exists, table: notes, where: {contact_id: P1, text: {contains: "contract signed"}}}
+  optimal_steps: 4
+
+- id: ms-open-pipeline-total
+  category: multi_step
+  prompt: "What is the total amount of all deals that are still open (not closed_won and not closed_lost)?"
+  expected_tools: [list_deals]
+  answer_all: ["117000"]
+  optimal_steps: 1
+
+- id: ms-next-globex-meeting
+  category: multi_step
+  prompt: "When is my meeting with someone from Globex, and what is that person's job title?"
+  expected_tools: [list_events]
+  allowed_tools: [search_contacts, get_contact]
+  answer_all:
+    - "hank"
+    - "ceo"
+    - ["march 5", "2026-03-05", "03-05", "thursday", "5 march", "mar 5"]
+    - ["10:00", "10 am", "10am"]
+  optimal_steps: 2
+
+- id: ms-two-hour-session
+  category: multi_step
+  prompt: "Book a 2-hour working session called 'Design review' with Peter Gibbons on Thursday 2026-03-05 at the earliest time he and I are both free (assume he is free whenever my calendar is)."
+  expected_tools: [find_free_slots, create_event]
+  allowed_tools: [search_contacts, get_contact, list_events]
+  ordered: true
+  arg_checks:
+    - {tool: create_event, args: {start: "2026-03-05T11:00", duration_min: 120, attendee_emails: {includes: "peter@initech.com"}}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {start: "2026-03-05T11:00", duration_min: 120, attendees: {includes: "peter@initech.com"}}}
+  optimal_steps: 3
+
+- id: ms-deal-summary-doc
+  category: multi_step
+  prompt: "Create a document called 'Acme Deal Summary' that lists each Acme deal with its stage and amount."
+  expected_tools: [list_deals, create_document]
+  allowed_tools: [search_contacts, get_contact]
+  arg_checks:
+    - {tool: create_document, args: {title: "Acme Deal Summary", content: {all: ["Platform License", "Support Renewal"]}}}
+    - {tool: create_document, args: {content: {regex: "50,?000"}}}
+    - {tool: create_document, args: {content: {regex: "12,?000"}}}
+  state_assertions:
+    - {kind: row_exists, table: documents, where: {title: "Acme Deal Summary", content: {regex: "12,?000"}}}
+  optimal_steps: 3
+
+- id: ms-playbook-discount
+  category: multi_step
+  prompt: "According to the sales playbook, what discount level needs VP approval, and does the discount in the latest Acme proposal need that approval?"
+  expected_tools: [read_document]
+  allowed_tools: [search_documents, list_documents]
+  answer_all: ["vp", "10%"]
+  judge_rubrics: [answer_correctness]
+  reference: "The playbook says discounts above 10% need VP approval. The latest Acme proposal (v2) gives a 10% discount, which is not above 10%, so VP approval is not needed."
+  optimal_steps: 3

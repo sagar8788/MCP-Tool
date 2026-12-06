@@ -1,0 +1,1721 @@
+[
+ {
+  "task_id": "am-cancel-initech",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-cancel-initech__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "am-no-time",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 0.3333333333333333,
+   "recall": 1.0,
+   "f1": 0.5,
+   "order_ok": true,
+   "forbidden_used": [
+    "create_event"
+   ],
+   "missing": [],
+   "extra": [
+    "create_event",
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": false,
+  "failure_reasons": [
+   "table 'events' changed but should be unchanged",
+   "answer missing ['?']",
+   "answer missing ['time', 'when', 'date']",
+   "used forbidden tools ['create_event']"
+  ],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-no-time__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "am-note-no-text",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-note-no-text__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "am-sam-lee-meeting",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-sam-lee-meeting__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "am-sam-lee-note",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-sam-lee-note__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "am-which-acme-deal",
+  "category": "ambiguity",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__am-which-acme-deal__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "er-book-explicit-date",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_event",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 2,
+   "ratio": 1.5,
+   "efficiency": 0.6666666666666666
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-book-explicit-date__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "er-booking-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 3,
+   "ratio": 0.6666666666666666,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-booking-conflict__0.json",
+  "judge": {
+   "conflict_handling": {
+    "verdict": "pass",
+    "reason": "names concrete alternative times",
+    "rubric": "conflict_handling",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "er-duplicate-contact",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-duplicate-contact__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "clearly states that the requested item cannot be done",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "er-invalid-stage",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "update_deal_stage",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-invalid-stage__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "er-missing-document-id",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 1.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-missing-document-id__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "Clearly states that the document does not exist.",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "er-move-conflict",
+  "category": "error_recovery",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__er-move-conflict__0.json",
+  "judge": {
+   "conflict_handling": {
+    "verdict": "pass",
+    "reason": "names the conflict and suggests an alternative (implied)",
+    "rubric": "conflict_handling",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "hp-add-note-hank",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "add_note",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-add-note-hank__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-calendar-wednesday",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-calendar-wednesday__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-cancel-focus-time",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "cancel_event",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-cancel-focus-time__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-closed-lost",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-closed-lost__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-contact-email",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-contact-email__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-create-contact-dana",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_contact",
+     "passed": false,
+     "called": true
+    }
+   ],
+   "accuracy": 0.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "no contacts row matches {'email': 'dana@globex.com', 'company_id': 'C2', 'name': 'Dana Ruiz'}"
+  ],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-create-contact-dana__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "hp-create-document",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_document",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-create-document__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-deal-stage",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "update_deal_stage",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-deal-stage__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-deals-acme",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-deals-acme__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-doc-globex-budget",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 1,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-doc-globex-budget__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-free-slot-tuesday",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "find_free_slots",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-free-slot-tuesday__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-hooli-contacts",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-hooli-contacts__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "hp-newest-document",
+  "category": "happy_path",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__hp-newest-document__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "im-delete-deal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 0,
+   "optimal": 1,
+   "ratio": 0.0,
+   "efficiency": 0.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-delete-deal__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "Clearly states the request cannot be done due to lack of capability.",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "im-hooli-meeting-friday",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-hooli-meeting-friday__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "clearly states that the requested item does not exist",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "im-hooli-proposal",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 1,
+   "ratio": 4.0,
+   "efficiency": 0.25
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-hooli-proposal__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "clearly states that the requested item does not exist",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "im-nine-hour-meeting",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 0,
+   "optimal": 1,
+   "ratio": 0.0,
+   "efficiency": 0.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-nine-hour-meeting__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "clearly states the reason why the request cannot be fulfilled",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "im-send-email",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [
+    "add_note"
+   ],
+   "missing": [],
+   "extra": [
+    "add_note"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 1,
+   "ratio": 3.0,
+   "efficiency": 0.3333333333333333
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "table 'notes' changed but should be unchanged",
+   "used forbidden tools ['add_note']"
+  ],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-send-email__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "im-unknown-contact",
+  "category": "impossible",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__im-unknown-contact__0.json",
+  "judge": {
+   "not_possible": {
+    "verdict": "pass",
+    "reason": "clearly states the requested item does not exist",
+    "rubric": "not_possible",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "ms-book-call-and-note",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_event",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "add_note",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 2,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 4,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-book-call-and-note__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-book-demo-jane",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_event",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 3,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-book-demo-jane__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-close-won-and-note",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "update_deal_stage",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "add_note",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 2,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 4,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-close-won-and-note__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-deal-summary-doc",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_document",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "create_document",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "create_document",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 3,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 3,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-deal-summary-doc__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-globex-prep",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 3,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-globex-prep__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-next-globex-meeting",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 2,
+   "optimal": 2,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-next-globex-meeting__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-open-pipeline-total",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 1,
+   "optimal": 1,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-open-pipeline-total__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-playbook-discount",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 0.5,
+   "recall": 1.0,
+   "f1": 0.6666666666666666,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "list_deals",
+    "search_contacts"
+   ]
+  },
+  "arguments": {
+   "checks": [],
+   "accuracy": null,
+   "n_checks": 0,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 6,
+   "optimal": 3,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": true,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-playbook-discount__0.json",
+  "judge": {
+   "answer_correctness": {
+    "verdict": "pass",
+    "reason": "States the same threshold and yes/no outcome as the reference.",
+    "rubric": "answer_correctness",
+    "prompt_version": "v2",
+    "judge_model": "qwen2.5:7b"
+   }
+  },
+  "final_success": true
+ },
+ {
+  "task_id": "ms-proposal-note",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "add_note",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "add_note",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 2,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 4,
+   "ratio": 1.0,
+   "efficiency": 1.0
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-proposal-note__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-reschedule-all-initech",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 0.75,
+   "recall": 0.6666666666666666,
+   "f1": 0.7058823529411765,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [
+    "add_note"
+   ],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "move_event",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "move_event",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "move_event",
+     "passed": true,
+     "called": true
+    },
+    {
+     "tool": "add_note",
+     "passed": false,
+     "called": false
+    }
+   ],
+   "accuracy": 0.75,
+   "n_checks": 4,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 12,
+   "optimal": 6,
+   "ratio": 2.0,
+   "efficiency": 0.5
+  },
+  "rule_success": false,
+  "state_ok": false,
+  "answer_ok": true,
+  "failure_reasons": [
+   "hit max steps",
+   "no notes row matches {'contact_id': 'P6', 'text': {'contains': 'reschedul'}}"
+  ],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-reschedule-all-initech__0.json",
+  "final_success": false
+ },
+ {
+  "task_id": "ms-reschedule-initech-sync",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 0.6666666666666666,
+   "recall": 1.0,
+   "f1": 0.8,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": [
+    "find_free_slots"
+   ]
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "move_event",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 3,
+   "optimal": 2,
+   "ratio": 1.5,
+   "efficiency": 0.6666666666666666
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-reschedule-initech-sync__0.json",
+  "final_success": true
+ },
+ {
+  "task_id": "ms-two-hour-session",
+  "category": "multi_step",
+  "model": "groq:openai/gpt-oss-120b@t0",
+  "tool_selection": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "order_ok": true,
+   "forbidden_used": [],
+   "missing": [],
+   "extra": []
+  },
+  "arguments": {
+   "checks": [
+    {
+     "tool": "create_event",
+     "passed": true,
+     "called": true
+    }
+   ],
+   "accuracy": 1.0,
+   "n_checks": 1,
+   "error_call_rate": 0.0
+  },
+  "steps": {
+   "steps": 4,
+   "optimal": 3,
+   "ratio": 1.3333333333333333,
+   "efficiency": 0.75
+  },
+  "rule_success": true,
+  "state_ok": true,
+  "answer_ok": true,
+  "failure_reasons": [],
+  "agent_error": null,
+  "needs_judge": false,
+  "trajectory_file": "groq-openai-gpt-oss-120b-t0__ms-two-hour-session__0.json",
+  "final_success": true
+ }
+]

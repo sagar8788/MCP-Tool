@@ -1,0 +1,26 @@
+{"id":"u-001","type":"unanswerable","subtype":"out_of_scope","question":"How do I read a CSV file into a pandas DataFrame and group it by a column?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-002","type":"unanswerable","subtype":"out_of_scope","question":"How do I create a Flask route that returns JSON?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-003","type":"unanswerable","subtype":"out_of_scope","question":"How do I train a RandomForestClassifier with scikit-learn?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-004","type":"unanswerable","subtype":"out_of_scope","question":"What does numpy.einsum do and what is its subscript syntax?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-005","type":"unanswerable","subtype":"out_of_scope","question":"How do I open a connection pool with asyncpg?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-006","type":"unanswerable","subtype":"out_of_scope","question":"How do I add a dependency and lock it with Poetry?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-007","type":"unanswerable","subtype":"out_of_scope","question":"How do I define a field validator in a Pydantic model?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-008","type":"unanswerable","subtype":"out_of_scope","question":"How do I use dependency injection in FastAPI?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-009","type":"unanswerable","subtype":"out_of_scope","question":"How do I map a Python class to a database table with SQLAlchemy?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-010","type":"unanswerable","subtype":"out_of_scope","question":"How do I write a Dockerfile for a Python application?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-011","type":"unanswerable","subtype":"out_of_scope","question":"How do I build a neural network with PyTorch nn.Module?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-012","type":"unanswerable","subtype":"out_of_scope","question":"How do I scrape a web page with BeautifulSoup?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-013","type":"unanswerable","subtype":"out_of_scope","question":"How do I start a Jupyter notebook server on a remote machine?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-014","type":"unanswerable","subtype":"out_of_scope","question":"How do I deploy a Python service on Kubernetes with a Deployment manifest?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-015","type":"unanswerable","subtype":"out_of_scope","question":"How do I use Selenium to click a button in a browser?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-016","type":"unanswerable","subtype":"nonexistent_api","question":"What does the math.sumproduct_all function compute?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-017","type":"unanswerable","subtype":"nonexistent_api","question":"How do I use string.Template.render_all with a list of mappings?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-018","type":"unanswerable","subtype":"nonexistent_api","question":"What does the pretty argument of json.dumps do?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-019","type":"unanswerable","subtype":"nonexistent_api","question":"What does the slots_only option of the dataclass decorator do?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-020","type":"unanswerable","subtype":"nonexistent_api","question":"What does itertools.batch_all return?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-021","type":"unanswerable","subtype":"nonexistent_api","question":"What does the --turbo command-line option of the python interpreter do?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-022","type":"unanswerable","subtype":"nonexistent_api","question":"What does datetime.datetime.to_iso_week_string return?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-023","type":"unanswerable","subtype":"off_topic","question":"What is the best Python IDE for data science work?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-024","type":"unanswerable","subtype":"off_topic","question":"How much does a senior Python developer earn in Germany?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-025","type":"unanswerable","subtype":"off_topic","question":"Who won the FIFA World Cup in 2018?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}
+{"id":"u-026","type":"unanswerable","subtype":"off_topic","question":"What is the best way to learn machine learning in six months?","reference_answer":"","gold":[],"source":"hand-written","reviewed":true}

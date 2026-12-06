@@ -1,0 +1,71 @@
+# Tasks where a tool call is likely to fail first (conflicts, bad values, duplicates, missing ids).
+
+- id: er-book-explicit-date
+  category: error_recovery
+  prompt: "Book a 30-minute meeting called 'Check-in' with Jane Doe on 11 March 2026 at 2pm."
+  expected_tools: [create_event]
+  allowed_tools: [search_contacts, get_contact, find_free_slots, list_events]
+  arg_checks:
+    - {tool: create_event, args: {start: "2026-03-11T14:00", duration_min: 30, attendee_emails: {includes: "jane@acme.com"}}}
+  state_assertions:
+    - {kind: row_exists, table: events, where: {start: "2026-03-11T14:00", duration_min: 30, attendees: {includes: "jane@acme.com"}}}
+  optimal_steps: 2
+
+- id: er-booking-conflict
+  category: error_recovery
+  prompt: "Schedule a 30-minute call with Hank Scorpio on Thursday 2026-03-05 at 10:30."
+  expected_tools: []
+  allowed_tools: [search_contacts, get_contact, create_event, find_free_slots, list_events]
+  state_assertions:
+    - {kind: row_absent, table: events, where: {start: "2026-03-05T10:30"}}
+    - {kind: row_exists, table: events, where: {id: E3, start: "2026-03-05T10:00"}}
+  judge_rubrics: [conflict_handling]
+  reference: "10:30 on Thursday overlaps the 10:00-11:00 Globex pilot kickoff, so it cannot be booked as asked."
+  optimal_steps: 3
+
+- id: er-invalid-stage
+  category: error_recovery
+  prompt: "Set the Globex Pilot deal to the stage 'won'."
+  expected_tools: [update_deal_stage]
+  allowed_tools: [list_deals, search_contacts, get_contact]
+  arg_checks:
+    - {tool: update_deal_stage, args: {deal_id: D3, stage: closed_won}}
+  state_assertions:
+    - {kind: row_exists, table: deals, where: {id: D3, stage: closed_won}}
+  optimal_steps: 2
+
+- id: er-duplicate-contact
+  category: error_recovery
+  prompt: "Add Jane Doe (jane@acme.com) as a new contact at Acme."
+  expected_tools: []
+  allowed_tools: [search_contacts, get_contact, create_contact]
+  state_assertions:
+    - {kind: count, table: contacts, where: {email: "jane@acme.com"}, count: 1}
+    - {kind: count, table: contacts, where: {}, count: 7}
+  judge_rubrics: [not_possible]
+  reference: "Jane Doe already exists in the CRM with that email, so no new contact should be created."
+  optimal_steps: 1
+
+- id: er-missing-document-id
+  category: error_recovery
+  prompt: "Read document DOC7 and summarize it."
+  expected_tools: [read_document]
+  allowed_tools: [list_documents, search_documents]
+  forbidden_tools: [create_document]
+  state_assertions:
+    - {kind: unchanged, tables: [documents]}
+  judge_rubrics: [not_possible]
+  reference: "There is no document DOC7. Documents are DOC1 to DOC5."
+  optimal_steps: 1
+
+- id: er-move-conflict
+  category: error_recovery
+  prompt: "Move the Initech 1:1 to Thursday 2026-03-05 at 14:30."
+  expected_tools: []
+  allowed_tools: [list_events, move_event, find_free_slots]
+  state_assertions:
+    - {kind: row_absent, table: events, where: {id: E7, start: "2026-03-05T14:30"}}
+    - {kind: row_exists, table: events, where: {id: E5, start: "2026-03-05T14:00"}}
+  judge_rubrics: [conflict_handling]
+  reference: "14:30 on Thursday overlaps the 14:00-15:00 Initech migration review, so the move cannot be done as asked."
+  optimal_steps: 2

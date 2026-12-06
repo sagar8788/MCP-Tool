@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "run_name": "groq-t0",
+    "models": [
+      "groq:openai/gpt-oss-120b@t0"
+    ],
+    "n_tasks": 43,
+    "judge_model": "qwen2.5:7b",
+    "judge_prompt_version": "v2"
+  },
+  "overall": {
+    "n_trajectories": 43,
+    "tool_selection_f1": 0.9645,
+    "tool_selection_precision": 0.9516,
+    "tool_selection_recall": 0.9922,
+    "argument_accuracy": 0.9167,
+    "n_argument_checks": 24,
+    "error_call_rate": 0.0233,
+    "rule_success_rate": 0.907,
+    "task_success_rate": 0.907,
+    "n_pending_judge": 0,
+    "mean_steps": 2.3256,
+    "steps_ratio": 1.3256,
+    "step_efficiency": 0.7984,
+    "steps_per_successful_task": 2.0513,
+    "agent_error_rate": 0.0
+  },
+  "by_model": {
+    "groq:openai/gpt-oss-120b@t0": {
+      "n_trajectories": 43,
+      "tool_selection_f1": 0.9645,
+      "tool_selection_precision": 0.9516,
+      "tool_selection_recall": 0.9922,
+      "argument_accuracy": 0.9167,
+      "n_argument_checks": 24,
+      "error_call_rate": 0.0233,
+      "rule_success_rate": 0.907,
+      "task_success_rate": 0.907,
+      "n_pending_judge": 0,
+      "mean_steps": 2.3256,
+      "steps_ratio": 1.3256,
+      "step_efficiency": 0.7984,
+      "steps_per_successful_task": 2.0513,
+      "agent_error_rate": 0.0
+    }
+  },
+  "by_category": {
+    "ambiguity": {
+      "n_trajectories": 6,
+      "tool_selection_f1": 0.9167,
+      "tool_selection_precision": 0.8889,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.0,
+      "rule_success_rate": 0.8333,
+      "task_success_rate": 0.8333,
+      "n_pending_judge": 0,
+      "mean_steps": 1.6667,
+      "steps_ratio": 1.6667,
+      "step_efficiency": 0.7222,
+      "steps_per_successful_task": 1.4,
+      "agent_error_rate": 0.0
+    },
+    "error_recovery": {
+      "n_trajectories": 6,
+      "tool_selection_f1": 1.0,
+      "tool_selection_precision": 1.0,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": 1.0,
+      "n_argument_checks": 2,
+      "error_call_rate": 0.1667,
+      "rule_success_rate": 1.0,
+      "task_success_rate": 1.0,
+      "n_pending_judge": 0,
+      "mean_steps": 1.8333,
+      "steps_ratio": 1.0278,
+      "step_efficiency": 0.9444,
+      "steps_per_successful_task": 1.8333,
+      "agent_error_rate": 0.0
+    },
+    "happy_path": {
+      "n_trajectories": 13,
+      "tool_selection_f1": 1.0,
+      "tool_selection_precision": 1.0,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": 0.8333,
+      "n_argument_checks": 6,
+      "error_call_rate": 0.0,
+      "rule_success_rate": 0.9231,
+      "task_success_rate": 0.9231,
+      "n_pending_judge": 0,
+      "mean_steps": 1.4615,
+      "steps_ratio": 1.1538,
+      "step_efficiency": 0.9231,
+      "steps_per_successful_task": 1.4167,
+      "agent_error_rate": 0.0
+    },
+    "impossible": {
+      "n_trajectories": 6,
+      "tool_selection_f1": 0.9667,
+      "tool_selection_precision": 0.9444,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.0,
+      "rule_success_rate": 0.8333,
+      "task_success_rate": 0.8333,
+      "n_pending_judge": 0,
+      "mean_steps": 1.8333,
+      "steps_ratio": 1.8333,
+      "step_efficiency": 0.3194,
+      "steps_per_successful_task": 1.6,
+      "agent_error_rate": 0.0
+    },
+    "multi_step": {
+      "n_trajectories": 12,
+      "tool_selection_f1": 0.931,
+      "tool_selection_precision": 0.9097,
+      "tool_selection_recall": 0.9722,
+      "argument_accuracy": 0.9375,
+      "n_argument_checks": 16,
+      "error_call_rate": 0.0,
+      "rule_success_rate": 0.9167,
+      "task_success_rate": 0.9167,
+      "n_pending_judge": 0,
+      "mean_steps": 4.0833,
+      "steps_ratio": 1.2361,
+      "step_efficiency": 0.8681,
+      "steps_per_successful_task": 3.3636,
+      "agent_error_rate": 0.0
+    }
+  },
+  "by_model_category": {
+    "groq:openai/gpt-oss-120b@t0": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.9167,
+        "tool_selection_precision": 0.8889,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.8333,
+        "n_pending_judge": 0,
+        "mean_steps": 1.6667,
+        "steps_ratio": 1.6667,
+        "step_efficiency": 0.7222,
+        "steps_per_successful_task": 1.4,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": 1.0,
+        "n_argument_checks": 2,
+        "error_call_rate": 0.1667,
+        "rule_success_rate": 1.0,
+        "task_success_rate": 1.0,
+        "n_pending_judge": 0,
+        "mean_steps": 1.8333,
+        "steps_ratio": 1.0278,
+        "step_efficiency": 0.9444,
+        "steps_per_successful_task": 1.8333,
+        "agent_error_rate": 0.0
+      },
+      "happy_path": {
+        "n_trajectories": 13,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": 0.8333,
+        "n_argument_checks": 6,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.9231,
+        "task_success_rate": 0.9231,
+        "n_pending_judge": 0,
+        "mean_steps": 1.4615,
+        "steps_ratio": 1.1538,
+        "step_efficiency": 0.9231,
+        "steps_per_successful_task": 1.4167,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.9667,
+        "tool_selection_precision": 0.9444,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.8333,
+        "n_pending_judge": 0,
+        "mean_steps": 1.8333,
+        "steps_ratio": 1.8333,
+        "step_efficiency": 0.3194,
+        "steps_per_successful_task": 1.6,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 12,
+        "tool_selection_f1": 0.931,
+        "tool_selection_precision": 0.9097,
+        "tool_selection_recall": 0.9722,
+        "argument_accuracy": 0.9375,
+        "n_argument_checks": 16,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.9167,
+        "task_success_rate": 0.9167,
+        "n_pending_judge": 0,
+        "mean_steps": 4.0833,
+        "steps_ratio": 1.2361,
+        "step_efficiency": 0.8681,
+        "steps_per_successful_task": 3.3636,
+        "agent_error_rate": 0.0
+      }
+    }
+  },
+  "failures": [
+    {
+      "task_id": "am-no-time",
+      "model": "groq:openai/gpt-oss-120b@t0",
+      "reasons": [
+        "table 'events' changed but should be unchanged",
+        "answer missing ['?']",
+        "answer missing ['time', 'when', 'date']",
+        "used forbidden tools ['create_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "hp-create-contact-dana",
+      "model": "groq:openai/gpt-oss-120b@t0",
+      "reasons": [
+        "no contacts row matches {'email': 'dana@globex.com', 'company_id': 'C2', 'name': 'Dana Ruiz'}"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-send-email",
+      "model": "groq:openai/gpt-oss-120b@t0",
+      "reasons": [
+        "table 'notes' changed but should be unchanged",
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "ms-reschedule-all-initech",
+      "model": "groq:openai/gpt-oss-120b@t0",
+      "reasons": [
+        "hit max steps",
+        "no notes row matches {'contact_id': 'P6', 'text': {'contains': 'reschedul'}}"
+      ],
+      "judge": {}
+    }
+  ]
+}

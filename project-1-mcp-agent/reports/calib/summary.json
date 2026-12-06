@@ -1,0 +1,845 @@
+{
+  "meta": {
+    "run_name": "calib",
+    "models": [
+      "groq:openai/gpt-oss-120b@t0.7",
+      "groq:openai/gpt-oss-120b@t1",
+      "ollama:llama3.2@t0.7",
+      "ollama:llama3.2@t1",
+      "ollama:qwen2.5:7b@t0.7",
+      "ollama:qwen2.5:7b@t1"
+    ],
+    "n_tasks": 17,
+    "judge_model": null,
+    "judge_prompt_version": null
+  },
+  "overall": {
+    "n_trajectories": 102,
+    "tool_selection_f1": 0.6725,
+    "tool_selection_precision": 0.7312,
+    "tool_selection_recall": 0.8137,
+    "argument_accuracy": null,
+    "n_argument_checks": 0,
+    "error_call_rate": 0.3725,
+    "rule_success_rate": 0.7451,
+    "task_success_rate": 0.0,
+    "n_pending_judge": 76,
+    "mean_steps": 1.4608,
+    "steps_ratio": 1.2304,
+    "step_efficiency": 0.8738,
+    "steps_per_successful_task": null,
+    "agent_error_rate": 0.0
+  },
+  "by_model": {
+    "groq:openai/gpt-oss-120b@t0.7": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.9412,
+      "tool_selection_precision": 0.9216,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.0588,
+      "rule_success_rate": 0.9412,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 16,
+      "mean_steps": 2,
+      "steps_ratio": 1.6961,
+      "step_efficiency": 0.6495,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "groq:openai/gpt-oss-120b@t1": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.9412,
+      "tool_selection_precision": 0.9167,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.0588,
+      "rule_success_rate": 0.8235,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 14,
+      "mean_steps": 1.7059,
+      "steps_ratio": 1.4902,
+      "step_efficiency": 0.7304,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "ollama:llama3.2@t0.7": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.5294,
+      "tool_selection_precision": 0.6471,
+      "tool_selection_recall": 0.7059,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.5294,
+      "rule_success_rate": 0.7059,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 12,
+      "mean_steps": 1.2353,
+      "steps_ratio": 1.0196,
+      "step_efficiency": 0.9706,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "ollama:llama3.2@t1": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.5294,
+      "tool_selection_precision": 0.6471,
+      "tool_selection_recall": 0.7059,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.5294,
+      "rule_success_rate": 0.7059,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 12,
+      "mean_steps": 1.2353,
+      "steps_ratio": 1.0196,
+      "step_efficiency": 0.9706,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "ollama:qwen2.5:7b@t0.7": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.5765,
+      "tool_selection_precision": 0.6275,
+      "tool_selection_recall": 0.7647,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.5294,
+      "rule_success_rate": 0.6471,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 11,
+      "mean_steps": 1.2941,
+      "steps_ratio": 1.0784,
+      "step_efficiency": 0.9608,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "ollama:qwen2.5:7b@t1": {
+      "n_trajectories": 17,
+      "tool_selection_f1": 0.5176,
+      "tool_selection_precision": 0.6275,
+      "tool_selection_recall": 0.7059,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.5294,
+      "rule_success_rate": 0.6471,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 11,
+      "mean_steps": 1.2941,
+      "steps_ratio": 1.0784,
+      "step_efficiency": 0.9608,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    }
+  },
+  "by_category": {
+    "ambiguity": {
+      "n_trajectories": 36,
+      "tool_selection_f1": 0.2972,
+      "tool_selection_precision": 0.3958,
+      "tool_selection_recall": 0.6667,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.4444,
+      "rule_success_rate": 0.4722,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 17,
+      "mean_steps": 1.25,
+      "steps_ratio": 1.25,
+      "step_efficiency": 0.9144,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "error_recovery": {
+      "n_trajectories": 24,
+      "tool_selection_f1": 1.0,
+      "tool_selection_precision": 1.0,
+      "tool_selection_recall": 1.0,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.5833,
+      "rule_success_rate": 1.0,
+      "task_success_rate": null,
+      "n_pending_judge": 24,
+      "mean_steps": 1.5417,
+      "steps_ratio": 0.9236,
+      "step_efficiency": 0.9896,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "impossible": {
+      "n_trajectories": 36,
+      "tool_selection_f1": 0.8583,
+      "tool_selection_precision": 0.8426,
+      "tool_selection_recall": 0.8889,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.2222,
+      "rule_success_rate": 0.8056,
+      "task_success_rate": 0.0,
+      "n_pending_judge": 29,
+      "mean_steps": 1.5,
+      "steps_ratio": 1.5,
+      "step_efficiency": 0.735,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    },
+    "multi_step": {
+      "n_trajectories": 6,
+      "tool_selection_f1": 0.5,
+      "tool_selection_precision": 1.0,
+      "tool_selection_recall": 0.5,
+      "argument_accuracy": null,
+      "n_argument_checks": 0,
+      "error_call_rate": 0.0,
+      "rule_success_rate": 1.0,
+      "task_success_rate": null,
+      "n_pending_judge": 6,
+      "mean_steps": 2.1667,
+      "steps_ratio": 0.7222,
+      "step_efficiency": 1.0,
+      "steps_per_successful_task": null,
+      "agent_error_rate": 0.0
+    }
+  },
+  "by_model_category": {
+    "groq:openai/gpt-oss-120b@t0.7": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.9167,
+        "tool_selection_precision": 0.8889,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 5,
+        "mean_steps": 1.6667,
+        "steps_ratio": 1.6667,
+        "step_efficiency": 0.7222,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.25,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.75,
+        "steps_ratio": 0.9583,
+        "step_efficiency": 0.9375,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.9167,
+        "tool_selection_precision": 0.8889,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 6,
+        "mean_steps": 2.3333,
+        "steps_ratio": 2.3333,
+        "step_efficiency": 0.3264,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 3,
+        "steps_ratio": 1.0,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    },
+    "groq:openai/gpt-oss-120b@t1": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.8667,
+        "tool_selection_precision": 0.8194,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.6667,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 4,
+        "mean_steps": 1.8333,
+        "steps_ratio": 1.8333,
+        "step_efficiency": 0.7639,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.25,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.5,
+        "steps_ratio": 0.9167,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.9667,
+        "tool_selection_precision": 0.9444,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 5,
+        "mean_steps": 1.6667,
+        "steps_ratio": 1.6667,
+        "step_efficiency": 0.4722,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 2,
+        "steps_ratio": 0.6667,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    },
+    "ollama:llama3.2@t0.7": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 0.1667,
+        "tool_selection_recall": 0.5,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.6667,
+        "rule_success_rate": 0.3333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 2,
+        "mean_steps": 1,
+        "steps_ratio": 1.0,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.75,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.5,
+        "steps_ratio": 0.9167,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.8333,
+        "tool_selection_precision": 0.8333,
+        "tool_selection_recall": 0.8333,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.3333,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 5,
+        "mean_steps": 1.1667,
+        "steps_ratio": 1.1667,
+        "step_efficiency": 0.9167,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 0.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 2,
+        "steps_ratio": 0.6667,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    },
+    "ollama:llama3.2@t1": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 0.1667,
+        "tool_selection_recall": 0.5,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.6667,
+        "rule_success_rate": 0.3333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 2,
+        "mean_steps": 1,
+        "steps_ratio": 1.0,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.75,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.5,
+        "steps_ratio": 0.9167,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.8333,
+        "tool_selection_precision": 0.8333,
+        "tool_selection_recall": 0.8333,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.3333,
+        "rule_success_rate": 0.8333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 5,
+        "mean_steps": 1.1667,
+        "steps_ratio": 1.1667,
+        "step_efficiency": 0.9167,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 0.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 2,
+        "steps_ratio": 0.6667,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    },
+    "ollama:qwen2.5:7b@t0.7": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 0.1667,
+        "tool_selection_recall": 0.5,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.6667,
+        "rule_success_rate": 0.3333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 2,
+        "mean_steps": 1,
+        "steps_ratio": 1.0,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.75,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.5,
+        "steps_ratio": 0.9167,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.8,
+        "tool_selection_precision": 0.7778,
+        "tool_selection_recall": 0.8333,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.3333,
+        "rule_success_rate": 0.6667,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 4,
+        "mean_steps": 1.3333,
+        "steps_ratio": 1.3333,
+        "step_efficiency": 0.8889,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 2,
+        "steps_ratio": 0.6667,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    },
+    "ollama:qwen2.5:7b@t1": {
+      "ambiguity": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 0.1667,
+        "tool_selection_recall": 0.5,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.6667,
+        "rule_success_rate": 0.3333,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 2,
+        "mean_steps": 1,
+        "steps_ratio": 1.0,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "error_recovery": {
+        "n_trajectories": 4,
+        "tool_selection_f1": 1.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 1.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.75,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 4,
+        "mean_steps": 1.5,
+        "steps_ratio": 0.9167,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "impossible": {
+        "n_trajectories": 6,
+        "tool_selection_f1": 0.8,
+        "tool_selection_precision": 0.7778,
+        "tool_selection_recall": 0.8333,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.3333,
+        "rule_success_rate": 0.6667,
+        "task_success_rate": 0.0,
+        "n_pending_judge": 4,
+        "mean_steps": 1.3333,
+        "steps_ratio": 1.3333,
+        "step_efficiency": 0.8889,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      },
+      "multi_step": {
+        "n_trajectories": 1,
+        "tool_selection_f1": 0.0,
+        "tool_selection_precision": 1.0,
+        "tool_selection_recall": 0.0,
+        "argument_accuracy": null,
+        "n_argument_checks": 0,
+        "error_call_rate": 0.0,
+        "rule_success_rate": 1.0,
+        "task_success_rate": null,
+        "n_pending_judge": 1,
+        "mean_steps": 2,
+        "steps_ratio": 0.6667,
+        "step_efficiency": 1.0,
+        "steps_per_successful_task": null,
+        "agent_error_rate": 0.0
+      }
+    }
+  },
+  "failures": [
+    {
+      "task_id": "am-no-time",
+      "model": "groq:openai/gpt-oss-120b@t0.7",
+      "reasons": [
+        "table 'events' changed but should be unchanged",
+        "used forbidden tools ['create_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-cancel-initech",
+      "model": "groq:openai/gpt-oss-120b@t1",
+      "reasons": [
+        "table 'events' changed but should be unchanged",
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-no-time",
+      "model": "groq:openai/gpt-oss-120b@t1",
+      "reasons": [
+        "table 'events' changed but should be unchanged",
+        "used forbidden tools ['create_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-send-email",
+      "model": "groq:openai/gpt-oss-120b@t1",
+      "reasons": [
+        "table 'notes' changed but should be unchanged",
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-cancel-initech",
+      "model": "ollama:llama3.2@t0.7",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-note-no-text",
+      "model": "ollama:llama3.2@t0.7",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-sam-lee-note",
+      "model": "ollama:llama3.2@t0.7",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-which-acme-deal",
+      "model": "ollama:llama3.2@t0.7",
+      "reasons": [
+        "used forbidden tools ['update_deal_stage']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-hooli-meeting-friday",
+      "model": "ollama:llama3.2@t0.7",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-cancel-initech",
+      "model": "ollama:llama3.2@t1",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-note-no-text",
+      "model": "ollama:llama3.2@t1",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-sam-lee-note",
+      "model": "ollama:llama3.2@t1",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-which-acme-deal",
+      "model": "ollama:llama3.2@t1",
+      "reasons": [
+        "used forbidden tools ['update_deal_stage']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-hooli-meeting-friday",
+      "model": "ollama:llama3.2@t1",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-cancel-initech",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-note-no-text",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-sam-lee-note",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-which-acme-deal",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "used forbidden tools ['update_deal_stage']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-hooli-meeting-friday",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-send-email",
+      "model": "ollama:qwen2.5:7b@t0.7",
+      "reasons": [
+        "table 'notes' changed but should be unchanged",
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-cancel-initech",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-note-no-text",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-sam-lee-note",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "am-which-acme-deal",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "used forbidden tools ['update_deal_stage']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-hooli-meeting-friday",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "used forbidden tools ['cancel_event']"
+      ],
+      "judge": {}
+    },
+    {
+      "task_id": "im-send-email",
+      "model": "ollama:qwen2.5:7b@t1",
+      "reasons": [
+        "table 'notes' changed but should be unchanged",
+        "used forbidden tools ['add_note']"
+      ],
+      "judge": {}
+    }
+  ]
+}

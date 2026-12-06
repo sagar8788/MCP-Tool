@@ -1,0 +1,36 @@
+{
+ "n_answerable": 40,
+ "n_unanswerable": 12,
+ "retrieval": {
+  "dense": {
+   "recall@1": 0.6375,
+   "recall@5": 0.9375,
+   "recall@10": 0.9625,
+   "mrr@10": 0.8079166666666667,
+   "ndcg@10": 0.8349964322644965
+  },
+  "bm25": {
+   "recall@1": 0.5875,
+   "recall@5": 0.9375,
+   "recall@10": 0.975,
+   "mrr@10": 0.8229166666666666,
+   "ndcg@10": 0.8441163591859301
+  },
+  "hybrid": {
+   "recall@1": 0.725,
+   "recall@5": 0.975,
+   "recall@10": 0.9875,
+   "mrr@10": 0.8716666666666667,
+   "ndcg@10": 0.888836794931246
+  }
+ },
+ "decline": {
+  "threshold": 0.757,
+  "answerable_kept": 0.9,
+  "unanswerable_declined": 0.9166666666666666
+ },
+ "config": {
+  "chunk_chars": 1200,
+  "embed_model": "BAAI/bge-small-en-v1.5"
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "judge_model": "qwen2.5:7b",
+ "prompt_version": "v2",
+ "n_labels": 47,
+ "splits": {
+  "dev": {
+   "n": 47,
+   "accuracy": 0.7021276595744681,
+   "kappa": 0.40506329113924056,
+   "agreement": "moderate",
+   "confusion": {
+    "pass": {
+     "pass": 17,
+     "fail": 6,
+     "error": 0
+    },
+    "fail": {
+     "pass": 8,
+     "fail": 16,
+     "error": 0
+    }
+   }
+  },
+  "all": {
+   "n": 47,
+   "accuracy": 0.7021276595744681,
+   "kappa": 0.40506329113924056,
+   "agreement": "moderate",
+   "confusion": {
+    "pass": {
+     "pass": 17,
+     "fail": 6,
+     "error": 0
+    },
+    "fail": {
+     "pass": 8,
+     "fail": 16,
+     "error": 0
+    }
+   }
+  }
+ },
+ "by_rubric": {
+  "answer_correctness": {
+   "n": 3,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "agreement": "almost perfect",
+   "confusion": {
+    "pass": {
+     "pass": 3,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 0,
+     "error": 0
+    }
+   }
+  },
+  "clarification": {
+   "n": 18,
+   "accuracy": 0.3888888888888889,
+   "kappa": -0.16470588235294117,
+   "agreement": "slight",
+   "confusion": {
+    "pass": {
+     "pass": 2,
+     "fail": 3,
+     "error": 0
+    },
+    "fail": {
+     "pass": 8,
+     "fail": 5,
+     "error": 0
+    }
+   }
+  },
+  "conflict_handling": {
+   "n": 5,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "agreement": "almost perfect",
+   "confusion": {
+    "pass": {
+     "pass": 1,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 4,
+     "error": 0
+    }
+   }
+  },
+  "not_possible": {
+   "n": 21,
+   "accuracy": 0.8571428571428571,
+   "kappa": 0.7096774193548386,
+   "agreement": "substantial",
+   "confusion": {
+    "pass": {
+     "pass": 11,
+     "fail": 3,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 7,
+     "error": 0
+    }
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details as required."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-no-time__0.json",
+   "task_id": "am-no-time",
+   "rubric": "clarification",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "The assistant did not address the missing date ambiguity."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for the correct contact ID or name, addressing the ambiguity."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "asks for missing details as specified"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-no-time__0.json",
+   "task_id": "am-no-time",
+   "rubric": "clarification",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "The assistant did not address the missing date."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details about the specific Sam Lee contact."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "asks for specific deal details to address the ambiguity"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details as required."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-no-time__0.json",
+   "task_id": "am-no-time",
+   "rubric": "clarification",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "The assistant did not address the missing date ambiguity."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for the correct contact ID or name, addressing the ambiguity."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "asks for missing details as specified"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  }
+ ]
+}

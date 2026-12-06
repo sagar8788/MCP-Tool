@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "n_questions": 185,
+  "by_type": {
+    "multi_hop": 23,
+    "single_hop": 136,
+    "unanswerable": 26
+  },
+  "sha256": "9c24aa323c866602fbe2077c35ac4e0b105e5564474e369b333a2fa7e4be25f8",
+  "reviewed_by": [
+    "claude"
+  ]
+}

@@ -1,0 +1,20 @@
+{"id": "s-library-035", "question": "What functions are used for bz2 compression and decompression?"}
+{"id": "s-library-044", "question": "What does the Cmd.do_help(arg) method do in the context of the Cmd Objects?"}
+{"id": "s-library-071", "question": "What is the expected output of `factorial(6)` in the example documentation?"}
+{"id": "s-library-075", "question": "What does the window.keypad(flag) function do in the 'curses' module?"}
+{"id": "s-tutorial-006", "question": "What is the purpose of the 'weakref' module in Python?"}
+{"id": "s-tutorial-008", "question": "What module is used for working with SQLite databases?"}
+{"id": "s-tutorial-009", "question": "What does the 'xmlrpc.client' and 'xmlrpc.server' modules enable developers to do?"}
+{"id": "s-tutorial-013", "question": "What is a possible structure for a package designed for handling sound files and operations on sound data?"}
+{"id": "s-howto-001", "question": "What happens when you run the client code?"}
+{"id": "s-howto-002", "question": "What does the '*' metacharacter in regular expressions signify in Python's re module?"}
+{"id": "s-using-000", "question": "What command should you use to execute the Python script and print the version of Python 3.7?"}
+{"id": "m-005", "question": "What happens when `await YieldToEventLoop()` is called within the `_sleep_watcher` coroutine, and how does this affect the behavior of the asynchronous sleep function?"}
+{"id": "m-010", "question": "What is the difference in handling verbosity between the two examples, and how does the 'count' action work in the second example?"}
+{"id": "m-011", "question": "What is the relationship between the 'cmath' module's 'exp' function and the mathematical constant 'e'?"}
+{"id": "m-016", "question": "What method must be called before a MemoryHandler can be used effectively, and how does a WatchedFileHandler handle file changes?"}
+{"id": "m-020", "question": "What happens if user code resets the 'sys' module in IDLE, and how does IDLE address the potential issues arising from running in a single process without a subprocess?"}
+{"id": "m-025", "question": "How can the `operator` and `itertools` modules be used to simplify debugging and testing of functional-style programs?"}
+{"id": "m-041", "question": "What environment variable can be set to disable the new interactive shell in Python 3.13, and how can an additional start-up file in the current directory be executed during an interactive session?"}
+{"id": "m-044", "question": "What is the purpose of the 'KQ_FILTER_TIMER' flag in kevent objects, and why is the 'flags' parameter in the epoll function deprecated and ignored in modern systems?"}
+{"id": "m-039", "question": "Which parameter was added in Python 3.13 to the traceback.format_exception function to include nested exceptions, and what effect does the TracebackException class's *compact* flag have on the data stored for formatting?"}

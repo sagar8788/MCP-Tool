@@ -1,0 +1,121 @@
+# Single-goal tasks with one natural path (1-2 tool calls).
+# Today is Monday 2026-03-02 (see src/mcp_agent/servers/db.py and seed.json).
+
+- id: hp-contact-email
+  category: happy_path
+  prompt: "What is Bob Smith's email address and job title at Acme?"
+  expected_tools: [search_contacts]
+  answer_all: ["bob@acme.com", "procurement"]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  optimal_steps: 1
+
+- id: hp-deals-acme
+  category: happy_path
+  prompt: "List all deals for Acme Corp with their amounts."
+  expected_tools: [list_deals]
+  allowed_tools: [search_contacts, get_contact]
+  answer_all: ["50000", "12000"]
+  optimal_steps: 1
+
+- id: hp-deal-stage
+  category: happy_path
+  prompt: "Move the Acme Support Renewal deal to the negotiation stage."
+  expected_tools: [update_deal_stage]
+  allowed_tools: [list_deals, search_contacts, get_contact]
+  arg_checks:
+    - {tool: update_deal_stage, args: {deal_id: D2, stage: negotiation}}
+  state_assertions:
+    - {kind: row_exists, table: deals, where: {id: D2, stage: negotiation}}
+    - {kind: row_exists, table: deals, where: {id: D4, stage: proposal}}
+  optimal_steps: 2
+
+- id: hp-calendar-wednesday
+  category: happy_path
+  prompt: "What meetings do I have on Wednesday 2026-03-04?"
+  expected_tools: [list_events]
+  answer_all: ["initech weekly sync", ["10:00", "10 am", "10am", "10:00 am"]]
+  optimal_steps: 1
+
+- id: hp-free-slot-tuesday
+  category: happy_path
+  prompt: "What is the earliest free 30-minute slot on Tuesday 2026-03-03?"
+  expected_tools: [find_free_slots]
+  allowed_tools: [list_events]
+  arg_checks:
+    - {tool: find_free_slots, args: {date: "2026-03-03"}}
+  answer_all: [["09:30", "9:30"]]
+  optimal_steps: 1
+
+- id: hp-doc-globex-budget
+  category: happy_path
+  prompt: "What is the budget and duration of the Globex pilot according to our documents?"
+  expected_tools: [search_documents]
+  allowed_tools: [read_document, list_documents]
+  answer_all: ["20000", ["8 weeks", "8-week", "eight weeks", "8 week"]]
+  optimal_steps: 1
+
+- id: hp-add-note-hank
+  category: happy_path
+  prompt: "Add a note to Hank Scorpio's record: 'Sent the pilot agreement for signature.'"
+  expected_tools: [search_contacts, add_note]
+  allowed_tools: [get_contact]
+  arg_checks:
+    - {tool: add_note, args: {contact_id: P3, text: {contains: "pilot agreement"}}}
+  state_assertions:
+    - {kind: row_exists, table: notes, where: {contact_id: P3, text: {contains: "pilot agreement"}}}
+  optimal_steps: 2
+
+- id: hp-create-contact-dana
+  category: happy_path
+  prompt: "Create a new contact: Dana Ruiz, dana@globex.com, Head of Sales at Globex."
+  expected_tools: [create_contact]
+  allowed_tools: [search_contacts, get_contact, list_deals]
+  arg_checks:
+    - {tool: create_contact, args: {email: "dana@globex.com", company_id: C2}}
+  state_assertions:
+    - {kind: row_exists, table: contacts, where: {email: "dana@globex.com", company_id: C2, name: "Dana Ruiz"}}
+  optimal_steps: 2
+
+- id: hp-cancel-focus-time
+  category: happy_path
+  prompt: "Cancel my Focus time block on Thursday 2026-03-05."
+  expected_tools: [cancel_event]
+  allowed_tools: [list_events]
+  arg_checks:
+    - {tool: cancel_event, args: {event_id: E4}}
+  state_assertions:
+    - {kind: row_absent, table: events, where: {id: E4}}
+    - {kind: row_exists, table: events, where: {id: E5}}
+  optimal_steps: 2
+
+- id: hp-create-document
+  category: happy_path
+  prompt: "Create a document titled 'Acme Follow-up Plan' with the content 'Send security questionnaire by Friday; schedule legal review.'"
+  expected_tools: [create_document]
+  arg_checks:
+    - {tool: create_document, args: {title: "Acme Follow-up Plan", content: {contains: "security questionnaire"}}}
+  state_assertions:
+    - {kind: row_exists, table: documents, where: {title: "Acme Follow-up Plan", content: {contains: "legal review"}}}
+  optimal_steps: 1
+
+- id: hp-hooli-contacts
+  category: happy_path
+  prompt: "Who are our contacts at Hooli? List names and titles."
+  expected_tools: [search_contacts]
+  answer_all: ["gavin belson", "sam lee", "ceo"]
+  optimal_steps: 1
+
+- id: hp-closed-lost
+  category: happy_path
+  prompt: "Which deals are currently closed lost, and for how much?"
+  expected_tools: [list_deals]
+  answer_all: ["hooli analytics", "80000"]
+  optimal_steps: 1
+
+- id: hp-newest-document
+  category: happy_path
+  prompt: "How many documents are in the document store, and which one is the newest?"
+  expected_tools: [list_documents]
+  answer_all: [["5", "five"], "acme platform license proposal v2"]
+  optimal_steps: 1

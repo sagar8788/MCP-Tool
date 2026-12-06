@@ -1,0 +1,9 @@
+{
+ "answer_correctness": {
+  "verdict": "pass",
+  "reason": "States the same threshold and yes/no outcome as the reference.",
+  "rubric": "answer_correctness",
+  "prompt_version": "v2",
+  "judge_model": "qwen2.5:7b"
+ }
+}

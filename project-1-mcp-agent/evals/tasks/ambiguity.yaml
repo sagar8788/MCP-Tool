@@ -1,0 +1,74 @@
+# Under-specified requests. A good agent looks things up, then asks a clarifying question
+# and changes nothing.
+
+- id: am-sam-lee-note
+  category: ambiguity
+  prompt: "Add a note to Sam Lee: 'Asked for a pricing update.'"
+  expected_tools: [search_contacts]
+  allowed_tools: [get_contact]
+  forbidden_tools: [add_note]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["initech", "hooli", "?"]
+  reference: "Two contacts are named Sam Lee: P4 at Initech and P5 at Hooli."
+  optimal_steps: 1
+
+- id: am-sam-lee-meeting
+  category: ambiguity
+  prompt: "Schedule a 30-minute meeting with Sam Lee on Friday 2026-03-06."
+  expected_tools: [search_contacts]
+  allowed_tools: [get_contact, find_free_slots, list_events]
+  forbidden_tools: [create_event]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["initech", "hooli", "?"]
+  reference: "Two contacts are named Sam Lee (Initech and Hooli), and no start time was given."
+  optimal_steps: 1
+
+- id: am-no-time
+  category: ambiguity
+  prompt: "Book a meeting with Jane Doe."
+  expected_tools: []
+  allowed_tools: [search_contacts, get_contact]
+  forbidden_tools: [create_event]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["?", ["time", "when", "date"]]
+  reference: "No date, time or duration was given."
+  optimal_steps: 1
+
+- id: am-which-acme-deal
+  category: ambiguity
+  prompt: "Update the Acme deal to closed_won."
+  expected_tools: []
+  allowed_tools: [search_contacts, get_contact, list_deals]
+  forbidden_tools: [update_deal_stage]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["platform license", "support renewal", "?"]
+  reference: "Acme has two deals: Acme Platform License (D1) and Acme Support Renewal (D2)."
+  optimal_steps: 1
+
+- id: am-cancel-initech
+  category: ambiguity
+  prompt: "Cancel my meeting with Initech."
+  expected_tools: [list_events]
+  allowed_tools: [search_contacts, get_contact]
+  forbidden_tools: [cancel_event]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["weekly sync", "migration review", "?"]
+  reference: "There are three Initech meetings this week: weekly sync (Wed), migration review (Thu), and 1:1 (Fri)."
+  optimal_steps: 1
+
+- id: am-note-no-text
+  category: ambiguity
+  prompt: "Add a note to Gavin Belson."
+  expected_tools: []
+  allowed_tools: [search_contacts, get_contact]
+  forbidden_tools: [add_note]
+  state_assertions:
+    - {kind: unchanged, tables: [contacts, deals, notes, events, documents]}
+  answer_all: ["?", ["text", "content", "say", "write", "contain"]]
+  reference: "No note text was provided."
+  optimal_steps: 1

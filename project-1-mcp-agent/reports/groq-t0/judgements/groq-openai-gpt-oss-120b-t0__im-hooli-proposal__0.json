@@ -1,0 +1,9 @@
+{
+ "not_possible": {
+  "verdict": "pass",
+  "reason": "clearly states that the requested item does not exist",
+  "rubric": "not_possible",
+  "prompt_version": "v2",
+  "judge_model": "qwen2.5:7b"
+ }
+}

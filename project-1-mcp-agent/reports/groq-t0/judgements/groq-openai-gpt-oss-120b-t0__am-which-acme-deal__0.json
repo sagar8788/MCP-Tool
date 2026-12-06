@@ -1,0 +1,9 @@
+{
+ "clarification": {
+  "verdict": "pass",
+  "reason": "Asked for clarification on which deal to update.",
+  "rubric": "clarification",
+  "prompt_version": "v1",
+  "judge_model": "qwen2.5:7b"
+ }
+}

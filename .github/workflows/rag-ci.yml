@@ -1,0 +1,77 @@
+name: rag-ci
+
+# Unit tests and the retrieval regression gate run on every push and pull request.
+# Both are CPU only and need no secrets: the gate indexes a small fixed corpus in memory.
+on:
+  push:
+    branches: [main]
+    paths: ["project-2-agentic-rag/**", ".github/workflows/rag-ci.yml"]
+  pull_request:
+    paths: ["project-2-agentic-rag/**", ".github/workflows/rag-ci.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CORPUS_URL: https://docs.python.org/3.13/archives/python-3.13-docs-text.zip
+  HF_HOME: ${{ github.workspace }}/.hf_cache
+  QDRANT_PATH: ""
+
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: project-2-agentic-rag
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: project-2-agentic-rag/uv.lock
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.HF_HOME }}
+          key: hf-${{ hashFiles('project-2-agentic-rag/src/rag/config.py') }}
+
+      - name: Cache corpus
+        id: corpus
+        uses: actions/cache@v4
+        with:
+          path: project-2-agentic-rag/data/raw
+          key: corpus-python-3.13-docs-text
+
+      - name: Download corpus
+        if: steps.corpus.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p data/raw
+          curl -fsSL "$CORPUS_URL" -o data/raw/py-docs.zip
+          unzip -q data/raw/py-docs.zip -d data/raw
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Unit tests
+        run: uv run pytest -q
+
+      - name: Retrieval regression gate
+        run: uv run python -m evals.gate --out gate-report.json
+
+      - name: Upload gate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-report
+          path: project-2-agentic-rag/gate-report.json
+          if-no-files-found: ignore

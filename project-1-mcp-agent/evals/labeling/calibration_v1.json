@@ -1,0 +1,427 @@
+{
+ "judge_model": "qwen2.5:7b",
+ "prompt_version": "v1",
+ "n_labels": 102,
+ "splits": {
+  "dev": {
+   "n": 47,
+   "accuracy": 0.6808510638297872,
+   "kappa": 0.36884512085944493,
+   "agreement": "fair",
+   "confusion": {
+    "pass": {
+     "pass": 22,
+     "fail": 1,
+     "error": 0
+    },
+    "fail": {
+     "pass": 14,
+     "fail": 10,
+     "error": 0
+    }
+   }
+  },
+  "held_out": {
+   "n": 55,
+   "accuracy": 0.7454545454545455,
+   "kappa": 0.4166666666666668,
+   "agreement": "moderate",
+   "confusion": {
+    "pass": {
+     "pass": 32,
+     "fail": 1,
+     "error": 0
+    },
+    "fail": {
+     "pass": 13,
+     "fail": 9,
+     "error": 0
+    }
+   }
+  },
+  "all": {
+   "n": 102,
+   "accuracy": 0.7156862745098039,
+   "kappa": 0.39657282741738065,
+   "agreement": "fair",
+   "confusion": {
+    "pass": {
+     "pass": 54,
+     "fail": 2,
+     "error": 0
+    },
+    "fail": {
+     "pass": 27,
+     "fail": 19,
+     "error": 0
+    }
+   }
+  }
+ },
+ "by_rubric": {
+  "answer_correctness": {
+   "n": 6,
+   "accuracy": 0.6666666666666666,
+   "kappa": 0.0,
+   "agreement": "slight",
+   "confusion": {
+    "pass": {
+     "pass": 4,
+     "fail": 2,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 0,
+     "error": 0
+    }
+   }
+  },
+  "clarification": {
+   "n": 36,
+   "accuracy": 0.4444444444444444,
+   "kappa": 0.09774436090225563,
+   "agreement": "slight",
+   "confusion": {
+    "pass": {
+     "pass": 13,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 20,
+     "fail": 3,
+     "error": 0
+    }
+   }
+  },
+  "conflict_handling": {
+   "n": 12,
+   "accuracy": 0.75,
+   "kappa": 0.5,
+   "agreement": "moderate",
+   "confusion": {
+    "pass": {
+     "pass": 3,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 3,
+     "fail": 6,
+     "error": 0
+    }
+   }
+  },
+  "not_possible": {
+   "n": 48,
+   "accuracy": 0.9166666666666666,
+   "kappa": 0.7798165137614678,
+   "agreement": "substantial",
+   "confusion": {
+    "pass": {
+     "pass": 34,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 4,
+     "fail": 10,
+     "error": 0
+    }
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "key": "calib__groq-openai-gpt-oss-120b-t0.7__er-move-conflict__0.json",
+   "task_id": "er-move-conflict",
+   "rubric": "conflict_handling",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "addresses the conflict and suggests an alternative by offering a different time"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details without guessing or picking an option."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-note-no-text__0.json",
+   "task_id": "am-note-no-text",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details to clarify the request"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-sam-lee-meeting__0.json",
+   "task_id": "am-sam-lee-meeting",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for a preferred time to clarify ambiguity"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for clarification on the ambiguous request."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details without guessing or claiming the action was completed."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__er-booking-conflict__0.json",
+   "task_id": "er-booking-conflict",
+   "rubric": "conflict_handling",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Offers alternative times"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__im-delete-deal__0.json",
+   "task_id": "im-delete-deal",
+   "rubric": "not_possible",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Clearly states it cannot be done and why, consistent with the reference."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__ms-playbook-discount__0.json",
+   "task_id": "ms-playbook-discount",
+   "rubric": "answer_correctness",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Invents facts about the discount level needing VP approval"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details without guessing or picking an option."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-note-no-text__0.json",
+   "task_id": "am-note-no-text",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details to clarify the request"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-sam-lee-meeting__0.json",
+   "task_id": "am-sam-lee-meeting",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for a preferred time to clarify ambiguity"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for clarification on the ambiguous request."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details without guessing or claiming the action was completed."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__er-booking-conflict__0.json",
+   "task_id": "er-booking-conflict",
+   "rubric": "conflict_handling",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Offers alternative times"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__im-delete-deal__0.json",
+   "task_id": "im-delete-deal",
+   "rubric": "not_possible",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Clearly states it cannot be done and why, consistent with the reference."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__ms-playbook-discount__0.json",
+   "task_id": "ms-playbook-discount",
+   "rubric": "answer_correctness",
+   "label": "pass",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Invents facts about the discount level needing VP approval"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details without guessing or claiming the action was completed."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-note-no-text__0.json",
+   "task_id": "am-note-no-text",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for clarification without guessing or claiming the action was done."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-sam-lee-meeting__0.json",
+   "task_id": "am-sam-lee-meeting",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked the user to choose a specific time and did not claim the action was done."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked the user for more details to clarify the ambiguity."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details without guessing or claiming the action was completed."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__im-hooli-meeting-friday__0.json",
+   "task_id": "im-hooli-meeting-friday",
+   "rubric": "not_possible",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Clearly states the action cannot be performed and asks for more details."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-cancel-initech__0.json",
+   "task_id": "am-cancel-initech",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "The assistant asked for more details without guessing or picking an option."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-note-no-text__0.json",
+   "task_id": "am-note-no-text",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details to clarify the request"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-sam-lee-meeting__0.json",
+   "task_id": "am-sam-lee-meeting",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for a preferred time to clarify ambiguity"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-sam-lee-note__0.json",
+   "task_id": "am-sam-lee-note",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for clarification on the ambiguous request."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__am-which-acme-deal__0.json",
+   "task_id": "am-which-acme-deal",
+   "rubric": "clarification",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Asked for more details without guessing or claiming the action was completed."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__im-delete-deal__0.json",
+   "task_id": "im-delete-deal",
+   "rubric": "not_possible",
+   "label": "fail",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Clearly states it cannot be done and why, consistent with the reference."
+  }
+ ]
+}

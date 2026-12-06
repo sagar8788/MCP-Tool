@@ -1,0 +1,20 @@
+# Secrets: never commit
+.env
+**/.env
+
+# Environments, caches, downloaded models and data
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.llm_cache/
+.hf_cache/
+*.db
+dbg.py
+
+# Project 2: corpus download and local Qdrant data
+project-2-agentic-rag/data/raw/
+project-2-agentic-rag/data/qdrant_local/
+# Project 2: run outputs (logs and large run folders); summaries are copied into the README
+project-2-agentic-rag/reports/*
+!project-2-agentic-rag/reports/.gitkeep

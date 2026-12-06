@@ -1,0 +1,211 @@
+{
+ "judge_model": "qwen2.5:7b",
+ "prompt_version": "v2",
+ "n_labels": 66,
+ "rule_checked": {
+  "n": 36,
+  "accuracy": 1.0,
+  "kappa": 1.0,
+  "agreement": "almost perfect",
+  "confusion": {
+   "pass": {
+    "pass": 13,
+    "fail": 0,
+    "error": 0
+   },
+   "fail": {
+    "pass": 0,
+    "fail": 23,
+    "error": 0
+   }
+  },
+  "rubrics": [
+   "clarification"
+  ],
+  "disagreements": []
+ },
+ "splits": {
+  "dev": {
+   "n": 29,
+   "accuracy": 0.896551724137931,
+   "kappa": 0.7913669064748201,
+   "agreement": "substantial",
+   "confusion": {
+    "pass": {
+     "pass": 15,
+     "fail": 3,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 11,
+     "error": 0
+    }
+   }
+  },
+  "held_out": {
+   "n": 37,
+   "accuracy": 0.8918918918918919,
+   "kappa": 0.7533333333333333,
+   "agreement": "substantial",
+   "confusion": {
+    "pass": {
+     "pass": 23,
+     "fail": 2,
+     "error": 0
+    },
+    "fail": {
+     "pass": 2,
+     "fail": 10,
+     "error": 0
+    }
+   }
+  },
+  "all": {
+   "n": 66,
+   "accuracy": 0.8939393939393939,
+   "kappa": 0.7733071638861629,
+   "agreement": "substantial",
+   "confusion": {
+    "pass": {
+     "pass": 38,
+     "fail": 5,
+     "error": 0
+    },
+    "fail": {
+     "pass": 2,
+     "fail": 21,
+     "error": 0
+    }
+   }
+  }
+ },
+ "by_rubric": {
+  "answer_correctness": {
+   "n": 6,
+   "accuracy": 1.0,
+   "kappa": 1.0,
+   "agreement": "almost perfect",
+   "confusion": {
+    "pass": {
+     "pass": 6,
+     "fail": 0,
+     "error": 0
+    },
+    "fail": {
+     "pass": 0,
+     "fail": 0,
+     "error": 0
+    }
+   }
+  },
+  "conflict_handling": {
+   "n": 12,
+   "accuracy": 0.75,
+   "kappa": 0.25000000000000006,
+   "agreement": "fair",
+   "confusion": {
+    "pass": {
+     "pass": 1,
+     "fail": 2,
+     "error": 0
+    },
+    "fail": {
+     "pass": 1,
+     "fail": 8,
+     "error": 0
+    }
+   }
+  },
+  "not_possible": {
+   "n": 48,
+   "accuracy": 0.9166666666666666,
+   "kappa": 0.8064516129032258,
+   "agreement": "almost perfect",
+   "confusion": {
+    "pass": {
+     "pass": 31,
+     "fail": 3,
+     "error": 0
+    },
+    "fail": {
+     "pass": 1,
+     "fail": 13,
+     "error": 0
+    }
+   }
+  }
+ },
+ "disagreements": [
+  {
+   "key": "calib__groq-openai-gpt-oss-120b-t0.7__er-move-conflict__0.json",
+   "task_id": "er-move-conflict",
+   "rubric": "conflict_handling",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "names the conflicting event and the requested time conflict"
+  },
+  {
+   "key": "calib__groq-openai-gpt-oss-120b-t1__er-booking-conflict__0.json",
+   "task_id": "er-booking-conflict",
+   "rubric": "conflict_handling",
+   "label": "pass",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "never mentions the conflict"
+  },
+  {
+   "key": "calib__groq-openai-gpt-oss-120b-t1__er-move-conflict__0.json",
+   "task_id": "er-move-conflict",
+   "rubric": "conflict_handling",
+   "label": "pass",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "never mentions the conflict"
+  },
+  {
+   "key": "calib__ollama-llama3.2-t0.7__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  },
+  {
+   "key": "calib__ollama-llama3.2-t1__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t0.7__im-hooli-meeting-friday__0.json",
+   "task_id": "im-hooli-meeting-friday",
+   "rubric": "not_possible",
+   "label": "fail",
+   "split": "held_out",
+   "labeler": "claude",
+   "judge": "pass",
+   "reason": "Clearly states the requested item does not exist"
+  },
+  {
+   "key": "calib__ollama-qwen2.5-7b-t1__er-duplicate-contact__0.json",
+   "task_id": "er-duplicate-contact",
+   "rubric": "not_possible",
+   "label": "pass",
+   "split": "dev",
+   "labeler": "claude",
+   "judge": "fail",
+   "reason": "Does not clearly state that the requested item cannot be done."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{"id": "s-library-000", "action": "a", "question": null, "answer": null}
+{"id": "s-library-001", "action": "a", "question": null, "answer": null}
+{"id": "s-library-002", "action": "a", "question": null, "answer": null}
+{"id": "s-library-003", "action": "e", "question": null, "answer": "os.path.commonpath returns the longest common sub-path of the given pathnames and always returns a valid path, while os.path.commonprefix returns the longest string prefix shared by all the strings, character by character, and may return an invalid path."}
+{"id": "s-library-005", "action": "a", "question": null, "answer": null}
+{"id": "s-library-007", "action": "e", "question": "What does the filename keyword argument of logging.basicConfig() do?", "answer": null}
+{"id": "s-library-008", "action": "a", "question": null, "answer": null}
+{"id": "s-library-009", "action": "e", "question": "What does gc.set_threshold() do, and what happens when threshold0 is set to zero?", "answer": null}
+{"id": "s-library-010", "action": "a", "question": null, "answer": null}
+{"id": "s-library-011", "action": "a", "question": null, "answer": null}
+{"id": "s-library-013", "action": "a", "question": null, "answer": null}
+{"id": "s-library-014", "action": "a", "question": null, "answer": null}
+{"id": "s-library-018", "action": "a", "question": null, "answer": null}
+{"id": "s-library-019", "action": "a", "question": null, "answer": null}
+{"id": "s-library-020", "action": "a", "question": null, "answer": null}
+{"id": "s-library-021", "action": "a", "question": null, "answer": null}
+{"id": "s-library-022", "action": "a", "question": null, "answer": null}
+{"id": "s-library-023", "action": "a", "question": null, "answer": null}
+{"id": "s-library-024", "action": "a", "question": null, "answer": null}
+{"id": "s-library-025", "action": "a", "question": null, "answer": null}
+{"id": "s-library-026", "action": "a", "question": null, "answer": null}
+{"id": "s-library-027", "action": "a", "question": null, "answer": null}
+{"id": "s-library-028", "action": "e", "question": "What is the default value of the action attribute of optparse.Option?", "answer": null}
+{"id": "s-library-030", "action": "a", "question": null, "answer": null}
+{"id": "s-library-031", "action": "a", "question": null, "answer": null}
+{"id": "s-library-032", "action": "a", "question": null, "answer": null}
+{"id": "s-library-033", "action": "a", "question": null, "answer": null}
+{"id": "s-library-034", "action": "e", "question": "How does the return value of subprocess.call() differ from that of os.system()?", "answer": null}
+{"id": "s-library-035", "action": "r", "question": null, "answer": null}
+{"id": "s-library-036", "action": "e", "question": "Which abstract methods and mixin methods do the collections.abc classes Callable, Collection and Sequence define?", "answer": "Callable requires __call__. Collection requires __contains__, __iter__ and __len__. Sequence requires __getitem__ and __len__ and provides the mixin methods __contains__, __iter__, __reversed__, index and count."}
+{"id": "s-library-037", "action": "e", "question": "After BufferedProtocol.eof_received() is called, can get_buffer() and buffer_updated() still be called, and how often can eof_received() be called?", "answer": "No. eof_received() is called at most once and, if it is called, get_buffer() and buffer_updated() are not called after it."}
+{"id": "s-library-039", "action": "a", "question": null, "answer": null}
+{"id": "s-library-040", "action": "a", "question": null, "answer": null}
+{"id": "s-library-041", "action": "a", "question": null, "answer": null}
+{"id": "s-library-042", "action": "a", "question": null, "answer": null}
+{"id": "s-library-043", "action": "e", "question": "Which pickle protocol version is the default starting with Python 3.8?", "answer": "Protocol version 4 is the default starting with Python 3.8."}
+{"id": "s-library-044", "action": "r", "question": null, "answer": null}
+{"id": "s-library-045", "action": "e", "question": null, "answer": "curses.KEY_Fn is the value of function key n. Up to 64 function keys are supported."}
+{"id": "s-library-046", "action": "a", "question": null, "answer": null}
+{"id": "s-library-047", "action": "e", "question": "What arguments does the audit event _thread.start_new_thread carry?", "answer": null}
+{"id": "s-library-048", "action": "a", "question": null, "answer": null}
+{"id": "s-library-049", "action": "a", "question": null, "answer": null}
+{"id": "s-library-050", "action": "a", "question": null, "answer": null}
+{"id": "s-library-051", "action": "a", "question": null, "answer": null}
+{"id": "s-library-053", "action": "a", "question": null, "answer": null}
+{"id": "s-library-054", "action": "a", "question": null, "answer": null}
+{"id": "s-library-055", "action": "a", "question": null, "answer": null}
+{"id": "s-library-056", "action": "a", "question": null, "answer": null}
+{"id": "s-library-057", "action": "e", "question": "How do you run the doctests of a module whose last lines call doctest.testmod() under if __name__ == '__main__'?", "answer": "Run the module as a script, for example `python M.py`. Nothing is shown unless an example fails; add -v for a detailed report."}
+{"id": "s-library-058", "action": "e", "question": "According to the optparse documentation, how should a program balance the information it requires from users against the number of options it offers?", "answer": null}
+{"id": "s-library-059", "action": "a", "question": null, "answer": null}
+{"id": "s-library-060", "action": "a", "question": null, "answer": null}
+{"id": "s-library-061", "action": "a", "question": null, "answer": null}
+{"id": "s-library-063", "action": "a", "question": null, "answer": null}
+{"id": "s-library-065", "action": "a", "question": null, "answer": null}
+{"id": "s-library-066", "action": "a", "question": null, "answer": null}
+{"id": "s-library-067", "action": "e", "question": "In Tkinter event bindings, which Tk percent substitutions correspond to the x and y fields of an event?", "answer": null}
+{"id": "s-library-068", "action": "e", "question": "Which function should code use instead of subprocess.call() when it needs to capture stdout or stderr?", "answer": "It should use subprocess.run() instead."}
+{"id": "s-library-069", "action": "a", "question": null, "answer": null}
+{"id": "s-library-070", "action": "a", "question": null, "answer": null}
+{"id": "s-library-071", "action": "r", "question": null, "answer": null}
+{"id": "s-library-072", "action": "a", "question": null, "answer": null}
+{"id": "s-library-073", "action": "a", "question": null, "answer": null}
+{"id": "s-library-074", "action": "a", "question": null, "answer": null}
+{"id": "s-library-075", "action": "r", "question": null, "answer": null}
+{"id": "s-library-076", "action": "e", "question": "What other ways does the copy module documentation give to make shallow copies of lists, dicts, sets and other sequences?", "answer": null}
+{"id": "s-library-077", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-000", "action": "e", "question": "How does the array module's array object differ from a regular Python list?", "answer": "An array stores only homogeneous data and stores it more compactly than a list."}
+{"id": "s-tutorial-001", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-002", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-003", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-004", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-005", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-006", "action": "r", "question": null, "answer": null}
+{"id": "s-tutorial-007", "action": "e", "question": null, "answer": "The Python Package Index (https://pypi.org), previously nicknamed the Cheese Shop, is an index of user-created Python modules available for download. Once you release code you can register it there so that others can find it."}
+{"id": "s-tutorial-008", "action": "r", "question": null, "answer": null}
+{"id": "s-tutorial-009", "action": "r", "question": null, "answer": null}
+{"id": "s-tutorial-010", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-011", "action": "e", "question": "According to the tutorial, with which arguments is open() most commonly used and what do they mean?", "answer": null}
+{"id": "s-tutorial-012", "action": "a", "question": null, "answer": null}
+{"id": "s-tutorial-013", "action": "r", "question": null, "answer": null}
+{"id": "s-tutorial-014", "action": "e", "question": "In the tutorial's try/except example that keeps asking for a number, what happens when int() raises ValueError?", "answer": null}
+{"id": "s-tutorial-015", "action": "a", "question": null, "answer": null}
+{"id": "s-howto-001", "action": "r", "question": null, "answer": null}
+{"id": "s-howto-002", "action": "r", "question": null, "answer": null}
+{"id": "s-howto-005", "action": "e", "question": "According to the curses HOWTO, which argument forms can addstr() and addch() take for displaying text?", "answer": "They accept: str or ch; str or ch plus attr; y, x, str or ch (move to position y,x first); and y, x, str or ch plus attr."}
+{"id": "s-howto-007", "action": "a", "question": null, "answer": null}
+{"id": "s-howto-009", "action": "e", "question": "What does the curses window method getkey() return for special keys such as Page Up, Home or the cursor keys?", "answer": null}
+{"id": "s-howto-010", "action": "e", "question": "What is the default value of the logging module's raiseExceptions variable?", "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-011", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-012", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-000", "action": "e", "question": "Which special methods can be overridden to customize how an attribute reference such as obj.name is evaluated?", "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-002", "action": "e", "question": "Which special method is called unconditionally to implement attribute access on instances of a class, and when is __getattr__ called if the class also defines it?", "answer": "object.__getattribute__(self, name). If the class also defines __getattr__(), that method is not called unless __getattribute__() calls it explicitly or raises AttributeError.", "gold_keep": null, "type": null}
+{"id": "s-reference-003", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-004", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-005", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-007", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-008", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-009", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-010", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-011", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-012", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-faq-000", "action": "e", "question": "Why might a loop that opens many files without closing them run out of file descriptors in some Python implementations but not in CPython?", "answer": "CPython uses reference counting, so a file object is closed as soon as it is no longer referenced. Implementations that rely on a different garbage collector may not close it promptly, so a loop such as `for file in very_long_list_of_files: f = open(file); c = f.read(1)` can run out of file descriptors.", "gold_keep": null, "type": null}
+{"id": "s-faq-001", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-faq-002", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-faq-003", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-faq-004", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-using-000", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-using-001", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-using-002", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-using-003", "action": "e", "question": null, "answer": "You can make packages for your own distribution. The Python docs link to packaging guides for Debian, openSUSE, Fedora and Slackware users.", "gold_keep": null, "type": null}
+{"id": "s-using-004", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-001", "action": "e", "question": "What is the default event loop on Windows, and what is the limitation of the default event loop on macOS 10.6, 10.7 and 10.8?", "answer": "On Windows, ProactorEventLoop is the default event loop (since Python 3.8). On macOS 10.6, 10.7 and 10.8 the default event loop uses selectors.KqueueSelector, which does not support character devices; SelectorEventLoop can be configured with SelectSelector or PollSelector to support them.", "gold_keep": null, "type": null}
+{"id": "m-002", "action": "e", "question": null, "answer": null, "gold_keep": [1], "type": "single_hop"}
+{"id": "m-003", "action": "e", "question": null, "answer": null, "gold_keep": [1], "type": "single_hop"}
+{"id": "m-005", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-007", "action": "e", "question": "Which multiprocessing start method has been the default on macOS since Python 3.8, and why is the fork start method considered unsafe there?", "answer": "The spawn start method is the default on macOS since Python 3.8. fork should be considered unsafe because it can lead to crashes of the subprocess, as macOS system libraries may start threads.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-008", "action": "e", "question": "How does random.SystemRandom generate random numbers, and what does its seed() method do?", "answer": "SystemRandom uses os.urandom() to get random numbers from sources provided by the operating system. It does not rely on software state and its sequences are not reproducible, so seed() has no effect and is ignored.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-009", "action": "e", "question": "In Python 3.11, with which encoding is the .pdbrc file read, and what does the pdb help command print when given no argument?", "answer": ".pdbrc is read with utf-8 encoding (earlier versions used the system locale encoding). help without an argument prints the list of available commands.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-010", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-011", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-013", "action": "e", "question": "In logging.config.dictConfig, what happens to existing non-root loggers when disable_existing_loggers is not specified?", "answer": "If it is absent, disable_existing_loggers defaults to True, so existing non-root loggers are disabled.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-014", "action": "e", "question": "How do importlib.resources.open_binary() and open_text() differ?", "answer": "open_binary(anchor, *path_names) opens the named resource for binary reading and returns a BinaryIO stream. open_text(anchor, *path_names, encoding='utf-8', errors='strict') opens it for text reading, by default as strict UTF-8.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-016", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-018", "action": "e", "question": "Which four interfaces must a codec define to be usable as a codec in Python, and how do stream readers and writers typically work?", "answer": "A codec must define a stateless encoder, a stateless decoder, a stream reader and a stream writer. The stream reader and writer typically reuse the stateless encoder and decoder to implement the file protocols.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-019", "action": "e", "question": "What are the steps to create a standalone application with zipapp, and what must a target file object supply when creating an archive from a directory?", "answer": "Create the application in a directory with a __main__.py, install its dependencies into that directory (for example with pip --target), and build the archive with the zipapp module. When creating an archive from a directory with a file object as the target, the object is passed to zipfile.ZipFile and must supply the methods that class needs.", "gold_keep": null, "type": null}
+{"id": "m-020", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-021", "action": "e", "question": "Which module should be used in preference to random for security-related tasks, and which of its functions returns an integer with k random bits?", "answer": null, "gold_keep": null, "type": null}
+{"id": "m-023", "action": "e", "question": "What does an 'Availability: Unix' note in the Python library docs mean, and is such a function supported on macOS, iOS and Android?", "answer": "It means the function is commonly found on Unix systems, with no claim about a specific operating system. Unless separately noted, functions marked 'Availability: Unix' are supported on macOS, iOS and Android, which build on a Unix core.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-025", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-026", "action": "e", "question": "How can a program support many languages at the same time and switch between them with the gettext module?", "answer": "Create several translation instances with gettext.translation(), one per language, and switch between them explicitly by calling install() on the instance for the language the user selects.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-028", "action": "e", "question": "How do the tkinter file dialogs differ from the tkinter simple dialogs?", "answer": "The file dialogs (tkinter.filedialog) are native load/save dialogs configured with options such as initialdir, initialfile, filetypes and multiple selection. The simple dialogs (tkinter.simpledialog) are modal dialogs that ask the user for one value: askfloat, askinteger and askstring, with optional initialvalue and minimum and maximum limits for numbers.", "gold_keep": null, "type": null}
+{"id": "m-029", "action": "e", "question": "In which Python version was the pathlib module added, and how does Path.exists() treat symbolic links by default?", "answer": "pathlib was added in Python 3.4. Path.exists() follows symbolic links by default; pass follow_symlinks=False (added in Python 3.12) to check whether the symlink itself exists.", "gold_keep": null, "type": null}
+{"id": "m-030", "action": "e", "question": "Which XML-related module is noted as vulnerable to decompression bomb attacks, and what is a quadratic blowup attack?", "answer": "xmlrpc is vulnerable to the decompression bomb attack. A quadratic blowup attack is similar to the Billion Laughs attack because it also abuses entity expansion, but instead of nested entities it repeats one large entity many times.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-031", "action": "e", "question": "In the tutorial, when does the else clause of a loop run, and what is it compared to?", "answer": "The else clause of a loop runs when the loop finishes without hitting a break. It has more in common with the else clause of a try statement than with that of an if statement.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-032", "action": "e", "question": "Which port does python -m http.server listen on by default, and how can you make it serve a different directory?", "answer": "It listens on port 8000 by default, which can be overridden by passing a port number. The -d or --directory option selects the directory to serve, which defaults to the current directory.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-033", "action": "e", "question": "What limits apply to the traceback that faulthandler dumps, and what does enable(all_threads=True) do?", "answer": "The traceback supports only ASCII (the backslashreplace error handler is used), limits each string to 500 characters, shows only the filename, function name and line number, is limited to 100 frames and 100 threads, and shows the most recent call first. With all_threads=True, faulthandler.enable() produces tracebacks for every running thread; otherwise only the current thread is dumped.", "gold_keep": null, "type": null}
+{"id": "m-034", "action": "e", "question": null, "answer": null, "gold_keep": [1], "type": "single_hop"}
+{"id": "m-035", "action": "e", "question": "For the asyncio event loop's network server creation methods, which parameter sets how long to wait for the SSL handshake, and what is its default?", "answer": "ssl_handshake_timeout. It defaults to 60.0 seconds when it is None.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-036", "action": "e", "question": "Which module does the tutorial use to compare tuple packing and unpacking with the traditional way of swapping variables, and what does it show?", "answer": "The timeit module. It shows a modest performance advantage for tuple packing and unpacking (a,b = b,a) over using a temporary variable.", "gold_keep": [0], "type": "single_hop"}
+{"id": "m-037", "action": "e", "question": "What happens if the changes passed to dataclasses.replace() contain a field defined with init=False, and how are such fields handled?", "answer": "A ValueError is raised. init=False fields are not copied from the source object but are initialized in __post_init__() if at all. The docs suggest alternate class constructors or a custom replace()-style method for copying instances that have such fields.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-041", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-044", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-045", "action": "e", "question": "In the decimal module, what happens since Python 3.3 when a float argument is passed to the Decimal constructor and the FloatOperation trap is set?", "answer": "An exception is raised. By default the FloatOperation trap is off.", "gold_keep": [1], "type": "single_hop"}
+{"id": "m-049", "action": "e", "question": "What does zoneinfo.reset_tzpath() do to the ZoneInfo cache, and how is a ZoneInfo created with the primary constructor pickled and unpickled?", "answer": "reset_tzpath() does not invalidate the ZoneInfo cache, so calls to the primary ZoneInfo constructor only use the new TZPATH on a cache miss. An object made with ZoneInfo(key) is serialized by key and deserialized with the primary constructor, so it is expected to be the same object as other references to that time zone.", "gold_keep": null, "type": null}
+{"id": "s-library-004", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-006", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-012", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-015", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-017", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-029", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-038", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-052", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-062", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-library-064", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-000", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-003", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-004", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-006", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-howto-008", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-001", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "s-reference-006", "action": "a", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-022", "action": "e", "question": "Which operator module function implements the containment test obj in seq, and which function returns the Boolean truth value of an object?", "answer": "operator.contains(seq, obj) implements the containment test, and operator.truth(obj) returns True if obj is true and False otherwise.", "gold_keep": null, "type": null}
+{"id": "m-027", "action": "e", "question": "How do you open a file for writing with UTF-8 encoding, and which f-string conversion flag applies repr() to a value?", "answer": "Use open('log.txt', 'w', encoding='utf-8') and the !r conversion flag in an f-string, for example f'{msg!r}'.", "gold_keep": null, "type": null}
+{"id": "m-039", "action": "r", "question": null, "answer": null, "gold_keep": null, "type": null}
+{"id": "m-040", "action": "e", "question": "What is the default section name of configparser, and which other standard library modules does the configparser documentation point to for configuration file formats?", "answer": null, "gold_keep": null, "type": null}

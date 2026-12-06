@@ -1,0 +1,53 @@
+[project]
+name = "agentic-rag"
+version = "0.1.0"
+description = "Eval-gated agentic RAG with hybrid retrieval, reranking and semantic caching"
+requires-python = ">=3.11"
+dependencies = [
+  "qdrant-client>=1.12",
+  "fastembed>=0.4",
+  "sentence-transformers>=3.0",
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "langgraph>=0.2",
+  "langchain-core>=0.3",
+  "langchain-groq>=0.2",
+  "langchain-google-genai>=2.0",
+  "langchain-ollama>=0.2",
+  "pydantic>=2.6",
+  "pyyaml>=6.0",
+  "python-dotenv>=1.0",
+  "numpy>=1.26",
+  "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.5"]
+
+[project.scripts]
+rag-ingest = "rag.ingest.cli:main"
+rag-search = "rag.retrieval.cli:main"
+rag-serve = "rag.api.main:main"
+rag-review = "evals.review_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rag", "evals"]
+dev-mode-dirs = ["src", "."]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "evals", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
