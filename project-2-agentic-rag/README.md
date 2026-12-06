@@ -194,4 +194,3 @@ artifact). On GitHub:
 - Only 26 unanswerable questions, so the decline threshold and decline rates are rough.
 - The gate covers retrieval and declining, not answer quality: answer metrics need an LLM and
   take hours on CPU, which does not fit a CI job.
-- Not yet run on GitHub Actions.
