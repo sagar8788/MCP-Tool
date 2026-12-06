@@ -45,9 +45,9 @@
 ## M6: Regression gate and CI
 - [x] `gate.py` and `baseline.json` (retrieval and decline rates on a fixed in-memory corpus; no judge needed)
 - [x] `.github/workflows/rag-ci.yml`: lint, tests, retrieval gate. No faithfulness gate (the judge is not reliable and too slow for CI)
-- [ ] Push to GitHub and see the workflow run
+- [x] Pushed to GitHub: CI passes on main; PR #1 (BM25 skipped) passes lint and tests but fails the gate
 - [ ] `nightly-eval.yml` with the full run (not done: needs a stronger judge first)
-- [x] Failing gate demonstrated locally: BM25 disabled, MRR and nDCG drops exceed tolerance, exit 1
+- [x] Failing gate demonstrated locally and on GitHub (PR #1): BM25 disabled, MRR and nDCG drops exceed tolerance, exit 1
 
 ## M7: Polish
 - [x] README results, latency and cache numbers, gate results, limitations (screenshot after the first GitHub run)

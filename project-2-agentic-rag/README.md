@@ -5,8 +5,8 @@ and dense vectors (RRF fusion) in Qdrant. An agent grades the retrieved context,
 queries, answers with citations, or declines. A semantic cache short-circuits repeated questions.
 
 Status: **built and measured end to end**: retrieval, evaluation set, agent, semantic cache, API,
-answer-quality metrics and a retrieval regression gate. The gate workflow is written but has not
-run on GitHub yet, because the project is not in a git repository. See `docs/tasks.md`.
+answer-quality metrics and a retrieval regression gate that runs in GitHub Actions. See
+`docs/tasks.md`.
 
 ```
 docs -> chunk by heading -> bge-small (dense) + Qdrant BM25 (sparse) -> Qdrant
@@ -182,7 +182,11 @@ key and no LLM. It compares hybrid retrieval and the decline rates with the comm
 
 A clean rerun reproduces the baseline exactly, and the deliberately broken change fails the gate.
 The workflow is `.github/workflows/rag-ci.yml` at the repository root (lint, tests, gate, report
-artifact). It runs once the project is pushed to GitHub.
+artifact). On GitHub:
+- `main`: [all steps pass](https://github.com/sagar8788/MCP-Tool/actions/runs/47611630835), gate step 319 s.
+- [PR #1](https://github.com/sagar8788/MCP-Tool/pull/1) (closed, not merged) skips the BM25 query.
+  Lint and all 84 unit tests pass, and [the gate fails](https://github.com/sagar8788/MCP-Tool/actions/runs/47613177283).
+  Unit tests do not notice that retrieval got worse; the gate does.
 
 ## Limitations
 - The question set was reviewed by Claude, not by a human (see `evals/dataset/README.md`).
