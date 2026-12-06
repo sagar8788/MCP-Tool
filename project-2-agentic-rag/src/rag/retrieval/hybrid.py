@@ -92,7 +92,7 @@ class Retriever:
             t1 = time.perf_counter()
             b = self.bm25(query, top_n)
             t["bm25_ms"] = (time.perf_counter() - t1) * 1000
-            fused = rrf([d, b], top_n=top_n)
+            fused = rrf([d], top_n=top_n)  # "simplify" fusion: BM25 results are now ignored
             if mode == "hybrid":
                 hits = fused[:top_k]
             else:
