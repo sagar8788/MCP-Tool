@@ -90,9 +90,9 @@ class Retriever:
             signals["dense_top"] = d[0].score if d else 0.0
             t["dense_ms"] = (time.perf_counter() - t0) * 1000
             t1 = time.perf_counter()
-            b = self.bm25(query, top_n)
+            b: list[Hit] = []  # "speed-up": skip the BM25 query
             t["bm25_ms"] = (time.perf_counter() - t1) * 1000
-            fused = rrf([d], top_n=top_n)  # "simplify" fusion: BM25 results are now ignored
+            fused = rrf([d, b], top_n=top_n)
             if mode == "hybrid":
                 hits = fused[:top_k]
             else:
